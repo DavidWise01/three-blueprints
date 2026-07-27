@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 1068
 slug  : three-blueprints
 seal  : c1b0e20c3f8273c5f5bf1f7e4c7295c57dd2c8885476df3693f96dff45667d19
-prev  : 27ffdb6a81448bd25c06a70ddd60331c34b9c13e38b8dccdde1516cbc3235153
-link  : 18d85da86fe632280ab7c5aaa77ecf6debabf39dde6ec958d965c0bb78e75d08
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : 5ab14cf0e29c4834f25280925e0e38c854f91d6ddc3e944c8fba400d4e9c3660
+link  : fbaade9bd52a4f1bdd2d0ba5210db8658b5d5f74f758b96e11d9b84d6fc218b2
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
